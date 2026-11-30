@@ -1,19 +1,67 @@
-<header class="site-header">
-  <a class="brand" routerLink="/" aria-label="Ir al inicio">
-    Rally &amp; Concentración Histórica Classic Motor
-  </a>
+<div class="site-shell">
+  <a class="site-shell__skip-link" href="#main-content">Saltar al contenido</a>
 
-  <nav aria-label="Navegación principal">
-    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
-      Inicio
-    </a>
-    <a routerLink="/catalogo" routerLinkActive="active">Catálogo de vehículos</a>
-    <a routerLink="/programa" routerLinkActive="active">Programa / Itinerario</a>
-    <a routerLink="/inscripcion" routerLinkActive="active">Inscripción</a>
-    <a routerLink="/guia-estilo" routerLinkActive="active">Guía de estilo</a>
-  </nav>
-</header>
+  <header class="site-header">
+    <div class="site-header__inner layout-container">
+      <a class="site-header__brand" routerLink="/" aria-label="Classic Motor, ir al inicio">
+        <span class="site-header__monogram" aria-hidden="true">CM</span>
+        <span class="site-header__brand-copy">
+          <span class="site-header__name">Classic Motor</span>
+          <span class="site-header__event">I Rally &amp; Concentración Histórica</span>
+        </span>
+      </a>
 
-<main>
-  <router-outlet />
-</main>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul class="site-nav__list">
+          <li class="site-nav__item">
+            <a
+              class="site-nav__link"
+              routerLink="/"
+              routerLinkActive="site-nav__link--active"
+              [routerLinkActiveOptions]="{ exact: true }"
+            >
+              Inicio
+            </a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" routerLink="/catalogo" routerLinkActive="site-nav__link--active">
+              Catálogo
+            </a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" routerLink="/programa" routerLinkActive="site-nav__link--active">
+              Programa
+            </a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" routerLink="/inscripcion" routerLinkActive="site-nav__link--active">
+              Inscripción
+            </a>
+          </li>
+          <li class="site-nav__item">
+            <a
+              class="site-nav__link"
+              routerLink="/guia-estilo"
+              routerLinkActive="site-nav__link--active"
+            >
+              Guía de estilo
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main" id="main-content">
+    <div class="site-main__inner layout-container">
+      <router-outlet />
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner layout-container">
+      <p class="site-footer__name">Classic Motor</p>
+      <p class="site-footer__description">I Rally &amp; Concentración Histórica</p>
+    </div>
+  </footer>
+</div>

@@ -1,0 +1,103 @@
+@use 'variables' as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: $color-ivory;
+  color: $color-ink;
+  font-family: $font-body;
+  font-size: 1rem;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: $color-burgundy;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: $color-leather;
+}
+
+:focus-visible {
+  outline: 3px solid $color-leather;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: $color-racing-green;
+  color: $color-ivory-light;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: $color-racing-green-dark;
+  font-family: $font-display;
+  font-weight: 600;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  margin-block: 0 0.75em;
+  font-size: clamp(2rem, 8vw, 3.25rem);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 5vw, 2.25rem);
+}
+
+p {
+  max-width: 70ch;
+}
+
+@media (min-width: $breakpoint-mobile) {
+  body {
+    font-size: 1.0625rem;
+  }
+}
+
+@media (min-width: $breakpoint-tablet) {
+  h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+  }
+}
+
+@media (min-width: $breakpoint-desktop) {
+  body {
+    font-size: 1.125rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

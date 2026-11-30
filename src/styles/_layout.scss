@@ -1,0 +1,25 @@
+@use 'variables' as *;
+
+.layout-container {
+  width: calc(100% - #{$space-6});
+  max-width: 82rem;
+  margin-inline: auto;
+}
+
+@media (min-width: $breakpoint-mobile) {
+  .layout-container {
+    width: calc(100% - #{$space-7});
+  }
+}
+
+@media (min-width: $breakpoint-tablet) {
+  .layout-container {
+    width: calc(100% - #{$space-8});
+  }
+}
+
+@media (min-width: $breakpoint-desktop) {
+  .layout-container {
+    width: calc(100% - #{$space-8});
+  }
+}
