@@ -44,45 +44,16 @@
 }
 
 .site-header__brand {
-  display: flex;
-  align-items: center;
-  gap: $space-3;
+  display: block;
+  width: min(100%, 13rem);
   color: $color-ivory-light;
   text-decoration: none;
 }
 
-.site-header__monogram {
-  display: grid;
-  width: 3rem;
-  aspect-ratio: 1;
-  place-items: center;
-  border: 1px solid $color-chrome;
-  border-radius: $radius-pill;
-  color: $color-chrome;
-  font-family: $font-display;
-  font-size: 1.125rem;
-  letter-spacing: 0.08em;
-}
-
-.site-header__brand-copy {
-  display: grid;
-  gap: $space-1;
-}
-
-.site-header__name {
-  font-family: $font-display;
-  font-size: 1.5rem;
-  font-weight: 700;
-  letter-spacing: 0.025em;
-  line-height: 1.1;
-}
-
-.site-header__event {
-  color: $color-chrome;
-  font-size: 0.6875rem;
-  letter-spacing: 0.08em;
-  line-height: 1.35;
-  text-transform: uppercase;
+.site-header__logo {
+  width: 100%;
+  height: auto;
+  border-radius: $radius-small;
 }
 
 .site-nav {
@@ -120,7 +91,7 @@
 
 .site-nav__link:hover,
 .site-nav__link--active {
-  border-color: rgb(189 197 194 / 42%);
+  border-color: rgb(199 182 149 / 42%);
   background: rgb(255 255 255 / 8%);
   color: $color-ivory-light;
 }
@@ -167,10 +138,6 @@
 @media (min-width: $breakpoint-mobile) {
   .site-header {
     padding-block: $space-5;
-  }
-
-  .site-header__event {
-    font-size: 0.75rem;
   }
 
   .site-nav__list {
@@ -220,6 +187,10 @@
     grid-template-columns: auto 1fr;
     justify-items: stretch;
     gap: $space-6;
+  }
+
+  .site-header__brand {
+    width: 12rem;
   }
 
   .site-nav {
