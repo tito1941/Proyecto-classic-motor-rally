@@ -1,2 +1,71 @@
-<h1>Inicio</h1>
-<p>Contenido de la página de inicio pendiente de desarrollo.</p>
+<div class="home-page">
+  <section class="home-hero" aria-labelledby="home-title">
+    <div class="home-hero__copy">
+      <p class="home-hero__eyebrow">Una celebración del motor clásico</p>
+      <h1 class="home-hero__title" id="home-title">
+        I Rally &amp; Concentración Histórica <span>Classic Motor</span>
+      </h1>
+      <p class="home-hero__description">
+        Una cita para compartir la afición por los automóviles clásicos, descubrir sus historias y
+        disfrutar de una jornada alrededor del motor.
+      </p>
+      <div class="home-hero__actions">
+        <a class="home-hero__action home-hero__action--primary" routerLink="/inscripcion">
+          Quiero participar
+        </a>
+        <a class="home-hero__action home-hero__action--secondary" routerLink="/catalogo">
+          Explorar vehículos
+        </a>
+      </div>
+    </div>
+
+    <figure class="home-hero__art">
+      <img
+        class="home-hero__image"
+        src="/images/logo-home.jpg"
+        alt="Emblema ilustrado de Classic Motor con un automóvil clásico y banderas de cuadros"
+        width="1024"
+        height="683"
+      />
+      <figcaption class="home-hero__caption">I Rally &amp; Concentración Histórica</figcaption>
+    </figure>
+  </section>
+
+  <section class="home-featured" aria-labelledby="home-featured-title">
+    <div class="home-section-heading">
+      <p class="home-section-heading__eyebrow">Un anticipo de la exposición</p>
+      <h2 class="home-section-heading__title" id="home-featured-title">Historias sobre ruedas</h2>
+      <p class="home-section-heading__description">
+        Estas fichas son ejemplos de presentación. Los vehículos participantes están pendientes de
+        confirmación.
+      </p>
+    </div>
+
+    <div class="home-featured__grid">
+      @for (vehicle of featuredVehicles; track vehicle.id) {
+        <app-vehicle-card [vehicle]="vehicle" />
+      }
+    </div>
+
+    <a class="home-featured__link" routerLink="/catalogo">Ver el catálogo de vehículos</a>
+  </section>
+
+  <section class="home-meeting" aria-labelledby="home-meeting-title">
+    <div class="home-meeting__mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64" focusable="false">
+        <circle cx="32" cy="32" r="27" />
+        <path d="M32 13v19l14 9M18 45h28" />
+        <circle cx="32" cy="32" r="3" />
+      </svg>
+    </div>
+    <div class="home-meeting__copy">
+      <p class="home-meeting__eyebrow">Información del evento</p>
+      <h2 class="home-meeting__title" id="home-meeting-title">Punto de encuentro</h2>
+      <p class="home-meeting__description">
+        La dirección oficial todavía no está confirmada. Actualizaremos este espacio cuando la
+        organización publique el lugar de salida.
+      </p>
+    </div>
+    <p class="home-meeting__status">Ubicación pendiente de confirmar</p>
+  </section>
+</div>

@@ -1,6 +1,6 @@
 # Classic Motor
 
-Web para el rally y la concentración histórica Classic Motor. Ahora mismo las páginas están preparadas, pero su contenido sigue pendiente.
+Web para el rally y la concentración histórica Classic Motor. La portada presenta el evento con contenido de muestra; las páginas de catálogo, programa, inscripción y guía de estilo están preparadas para desarrollarse.
 
 ## Empezar
 

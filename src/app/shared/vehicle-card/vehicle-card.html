@@ -1,0 +1,42 @@
+<article class="vehicle-card" [attr.aria-labelledby]="'vehicle-card-title-' + vehicle().id">
+  <div class="vehicle-card__illustration" aria-hidden="true">
+    <svg viewBox="0 0 320 156" aria-hidden="true" focusable="false">
+      @switch (vehicle().illustration) {
+        @case ('roadster') {
+          <path class="vehicle-card__body" d="M37 106 54 88h55l24-23h62l29 23h39l20 18v19H37z" />
+          <path class="vehicle-card__detail" d="M121 88h78M57 100h205M141 88v-14h28" />
+          <circle class="vehicle-card__wheel" cx="91" cy="124" r="15" />
+          <circle class="vehicle-card__wheel" cx="235" cy="124" r="15" />
+        }
+        @case ('saloon') {
+          <path class="vehicle-card__body" d="m31 105 13-18h43l22-30h88l31 30h43l18 18v20H31z" />
+          <path
+            class="vehicle-card__detail"
+            d="m101 87 19-25h35v25zm61-25h31l25 25h-56zM43 101h244"
+          />
+          <circle class="vehicle-card__wheel" cx="86" cy="125" r="15" />
+          <circle class="vehicle-card__wheel" cx="247" cy="125" r="15" />
+        }
+        @case ('touring') {
+          <path
+            class="vehicle-card__body"
+            d="m27 107 18-17 53-6 39-27h60l31 27 43 7 19 16v18H27z"
+          />
+          <path class="vehicle-card__detail" d="m112 83 30-22h53l26 24zm-69 17h244" />
+          <circle class="vehicle-card__wheel" cx="84" cy="125" r="15" />
+          <circle class="vehicle-card__wheel" cx="255" cy="125" r="15" />
+        }
+      }
+    </svg>
+    <span class="vehicle-card__number" aria-hidden="true">{{ vehicle().number }}</span>
+  </div>
+
+  <div class="vehicle-card__content">
+    <p class="vehicle-card__badge">Ejemplo · demostración</p>
+    <p class="vehicle-card__category">{{ vehicle().category }}</p>
+    <h3 class="vehicle-card__title" [id]="'vehicle-card-title-' + vehicle().id">
+      {{ vehicle().title }}
+    </h3>
+    <p class="vehicle-card__description">{{ vehicle().description }}</p>
+  </div>
+</article>
