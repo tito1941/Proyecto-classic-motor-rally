@@ -1,2 +1,75 @@
-<h1>Catálogo de vehículos</h1>
-<p>Contenido del catálogo pendiente de desarrollo.</p>
+<section class="catalog" aria-labelledby="catalog-title">
+  <header class="catalog__header">
+    <p class="catalog__eyebrow">Cuaderno de automóviles</p>
+    <h1 class="catalog__title" id="catalog-title">Catálogo de vehículos</h1>
+    <p class="catalog__intro">
+      Una selección de fichas para descubrir distintas carrocerías y sus historias.
+    </p>
+    <p class="catalog__notice">
+      <strong>Contenido de demostración.</strong> Marcas, modelos, imágenes y datos son ficticios;
+      ningún vehículo participante está confirmado.
+    </p>
+  </header>
+
+  <form
+    class="catalog__filters"
+    aria-label="Filtros del catálogo"
+    (submit)="$event.preventDefault()"
+  >
+    <div class="catalog__field">
+      <label class="catalog__label" for="catalog-search">Buscar en el catálogo</label>
+      <input
+        #searchInput
+        class="catalog__input"
+        id="catalog-search"
+        name="search"
+        type="search"
+        placeholder="Marca, modelo, año o historia"
+        autocomplete="off"
+        [value]="searchTerm()"
+        (input)="updateSearchTerm(searchInput.value)"
+      />
+    </div>
+    <div class="catalog__field">
+      <label class="catalog__label" for="catalog-category">Tipo de vehículo</label>
+      <select
+        #categorySelect
+        class="catalog__select"
+        id="catalog-category"
+        name="category"
+        [value]="selectedCategory()"
+        (change)="updateCategory(categorySelect.value)"
+      >
+        @for (category of categories(); track category) {
+          <option [value]="category">{{ category }}</option>
+        }
+      </select>
+    </div>
+  </form>
+
+  @if (isLoading()) {
+    <p class="catalog__status" role="status">Cargando vehículos de muestra…</p>
+  } @else if (loadError(); as errorMessage) {
+    <p class="catalog__status catalog__status--error" role="alert">{{ errorMessage }}</p>
+  } @else if (vehicles().length === 0) {
+    <p class="catalog__status" role="status">Todavía no hay vehículos en este catálogo.</p>
+  } @else if (filteredVehicles().length > 0) {
+    <p class="catalog__count" aria-live="polite">
+      {{ filteredVehicles().length }}
+      {{ filteredVehicles().length === 1 ? 'vehículo encontrado' : 'vehículos encontrados' }}
+    </p>
+    <div class="catalog__grid">
+      @for (vehicle of filteredVehicles(); track vehicle.id) {
+        <app-vehicle-card [vehicle]="vehicle" />
+      }
+    </div>
+  } @else {
+    <div class="catalog__empty" role="status" aria-live="polite">
+      <h2 class="catalog__empty-title">No encontramos coincidencias</h2>
+      <p class="catalog__empty-description">
+        Prueba con otra búsqueda o selecciona una categoría distinta.
+      </p>
+      <button class="catalog__reset" type="button" (click)="resetFilters()">Limpiar filtros</button>
+    </div>
+  }
+</section>

@@ -2,11 +2,17 @@ import { Component, input } from '@angular/core';
 
 export interface VehicleCardData {
   id: string;
-  number: string;
+  number?: string;
+  make: string;
+  model: string;
+  year?: number;
   category: string;
+  power?: string;
   description: string;
-  illustration: 'roadster' | 'saloon' | 'touring';
-  title: string;
+  image?: string;
+  imageAlt?: string;
+  history?: string;
+  illustration?: 'roadster' | 'saloon' | 'touring';
 }
 
 @Component({

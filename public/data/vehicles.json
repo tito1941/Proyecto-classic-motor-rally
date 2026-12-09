@@ -1,0 +1,74 @@
+[
+  {
+    "id": "albor-gt-1600",
+    "make": "Albor",
+    "model": "GT 1600",
+    "year": 1962,
+    "category": "Gran turismo",
+    "power": "110 CV",
+    "image": "/images/vehicles/albor-gt.svg",
+    "imageAlt": "Ilustración de demostración de un gran turismo clásico verde con carrocería alargada",
+    "description": "Un gran turismo imaginario de líneas largas, pensado para viajar con comodidad.",
+    "history": "Marca, modelo y trayectoria inventados para mostrar cómo se presentarán las fichas del catálogo."
+  },
+  {
+    "id": "riviera-sprint-20",
+    "make": "Riviera",
+    "model": "Sprint 2.0",
+    "year": 1965,
+    "category": "Deportivo",
+    "power": "125 CV",
+    "image": "/images/vehicles/riviera-sprint.svg",
+    "imageAlt": "Ilustración de demostración de un deportivo clásico burdeos de dos plazas",
+    "description": "Un biplaza ficticio de carácter ágil, con proporciones compactas y aspecto deportivo.",
+    "history": "Vehículo y fabricante creados como contenido de muestra; no corresponden a una inscripción real."
+  },
+  {
+    "id": "northstar-roadster-15",
+    "make": "Northstar",
+    "model": "Roadster 1500",
+    "year": 1958,
+    "category": "Roadster",
+    "power": "95 CV",
+    "image": "/images/vehicles/northstar-roadster.svg",
+    "imageAlt": "Ilustración de demostración de un roadster clásico abierto de color marfil",
+    "description": "Un roadster imaginario de cabina abierta y tamaño ligero, pensado para carreteras secundarias.",
+    "history": "Ficha totalmente ficticia para la demostración de filtros, imágenes y datos técnicos."
+  },
+  {
+    "id": "boreal-berlina-20",
+    "make": "Boreal",
+    "model": "Berlina 2000",
+    "year": 1967,
+    "category": "Berlina",
+    "power": "102 CV",
+    "image": "/images/vehicles/boreal-berlina.svg",
+    "imageAlt": "Ilustración de demostración de una berlina clásica verde oscuro con cuatro puertas",
+    "description": "Una berlina familiar imaginaria, con una silueta sobria y detalles cromados.",
+    "history": "La marca, el modelo y los datos son ficticios y se sustituirán por los vehículos confirmados."
+  },
+  {
+    "id": "lusitania-coupe-18",
+    "make": "Lusitania",
+    "model": "Coupé 1800",
+    "year": 1964,
+    "category": "Coupé",
+    "power": "118 CV",
+    "image": "/images/vehicles/lusitania-coupe.svg",
+    "imageAlt": "Ilustración de demostración de un coupé clásico granate con techo bajo",
+    "description": "Un coupé ficticio de techo bajo que combina una carrocería elegante con un motor de muestra.",
+    "history": "Esta historia no describe un coche real: sirve como texto de ejemplo para la ficha."
+  },
+  {
+    "id": "valverde-touring-19",
+    "make": "Valverde",
+    "model": "Touring 1900",
+    "year": 1969,
+    "category": "Turismo",
+    "power": "108 CV",
+    "image": "/images/vehicles/valverde-touring.svg",
+    "imageAlt": "Ilustración de demostración de un turismo clásico azul verdoso de perfil",
+    "description": "Un turismo de ficción diseñado para completar la selección de ejemplos del catálogo.",
+    "history": "Datos inventados exclusivamente para la práctica; la organización aún no ha confirmado vehículos participantes."
+  }
+]

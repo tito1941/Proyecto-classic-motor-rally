@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320">
+  <defs>
+    <linearGradient id="scene" x2="0" y2="1">
+      <stop stop-color="#46353a" />
+      <stop offset="1" stop-color="#21171b" />
+    </linearGradient>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#894640" />
+      <stop offset="1" stop-color="#4f171c" />
+    </linearGradient>
+  </defs>
+  <path fill="url(#scene)" d="M0 0h600v320H0z" />
+  <circle cx="494" cy="55" r="89" fill="#f2e5cc" opacity=".07" />
+  <path d="M0 257h600" stroke="#c7b695" opacity=".3" />
+  <path d="m49 222 26-38 103-19 70-56h139l59 60 81 18 25 35v25H49z" fill="url(#paint)" stroke="#f2e5cc" stroke-width="4" />
+  <path d="m195 164 62-49h66l48 49zm188-49h20l47 49h-67z" fill="#21171b" stroke="#c7b695" stroke-width="3" />
+  <path d="M66 205h467M237 168h136" fill="none" stroke="#f2e5cc" stroke-width="4" />
+  <path d="M69 225h38m433 0h27" stroke="#f2e5cc" stroke-width="8" />
+  <g fill="#101e13" stroke="#c7b695" stroke-width="7">
+    <circle cx="153" cy="239" r="32" />
+    <circle cx="461" cy="239" r="32" />
+  </g>
+  <g fill="#947348">
+    <circle cx="153" cy="239" r="9" />
+    <circle cx="461" cy="239" r="9" />
+  </g>
+</svg>

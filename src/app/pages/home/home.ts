@@ -6,29 +6,32 @@ const featuredVehicles: VehicleCardData[] = [
   {
     id: 'muestra-roadster',
     number: '01',
+    make: 'Roadster',
+    model: 'clásico',
     category: 'Deportivo abierto',
     description:
       'Una silueta ligera y abierta, pensada para disfrutar del camino con todos los sentidos.',
     illustration: 'roadster',
-    title: 'Roadster clásico',
   },
   {
     id: 'muestra-berlina',
     number: '02',
+    make: 'Berlina',
+    model: 'de época',
     category: 'Berlina histórica',
     description:
       'Líneas elegantes y espacio para viajar; un formato que marcó época en las carreteras.',
     illustration: 'saloon',
-    title: 'Berlina de época',
   },
   {
     id: 'muestra-gran-turismo',
     number: '03',
+    make: 'Gran turismo',
+    model: 'europeo',
     category: 'Gran turismo',
     description:
       'La combinación de comodidad y carácter deportivo en una carrocería de largo recorrido.',
     illustration: 'touring',
-    title: 'Gran turismo europeo',
   },
 ];
 
