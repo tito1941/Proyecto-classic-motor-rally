@@ -2,9 +2,9 @@ export interface Vehicle {
   id: string;
   make: string;
   model: string;
-  year: number;
+  year: number | null;
   category: string;
-  power: string;
+  power: string | null;
   image: string;
   imageAlt: string;
   description: string;

@@ -1,0 +1,285 @@
+@use '../../../styles/variables' as *;
+
+.program {
+  display: grid;
+  gap: $space-8;
+}
+
+.program__header {
+  max-width: 52rem;
+}
+
+.program__eyebrow,
+.program__section-eyebrow {
+  margin: 0;
+  color: $color-leather;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.program__title {
+  margin-block: $space-2;
+}
+
+.program__intro {
+  margin: 0;
+  color: $color-muted;
+}
+
+.program__notice,
+.program__route-note {
+  padding: $space-3 $space-4;
+  border-left: 4px solid $color-burgundy;
+  background: $color-ivory-light;
+  color: $color-ink;
+  font-size: 0.9375rem;
+}
+
+.program__notice {
+  margin: $space-4 0 0;
+}
+
+.program__schedule,
+.program__route {
+  display: grid;
+  gap: $space-5;
+}
+
+.program__section-heading {
+  max-width: 46rem;
+}
+
+.program__section-title {
+  margin: $space-2 0;
+}
+
+.program__section-description {
+  margin: 0;
+  color: $color-muted;
+}
+
+.program__timeline {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid $color-chrome;
+  list-style: none;
+}
+
+.program__timeline-item {
+  display: grid;
+  grid-template-columns: minmax(4.5rem, auto) minmax(0, 1fr);
+  gap: $space-2 $space-4;
+  align-items: start;
+  padding: $space-4 0;
+  border-bottom: 1px solid $color-chrome;
+}
+
+.program__time {
+  padding-top: 0.125rem;
+  color: $color-burgundy;
+  font-family: $font-display;
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.program__activity-title {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.program__activity-description {
+  margin: $space-1 0 0;
+  color: $color-muted;
+  font-size: 0.9375rem;
+}
+
+.program__provisional-label {
+  grid-column: 2;
+  width: fit-content;
+  padding: 0.125rem $space-2;
+  border: 1px solid $color-chrome;
+  border-radius: $radius-pill;
+  color: $color-muted;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.program__route-panel {
+  overflow: hidden;
+  padding: $space-4;
+  border: 1px solid $color-chrome;
+  border-radius: $radius-medium;
+  background:
+    radial-gradient(ellipse at 100% 0, rgb(199 182 149 / 18%), transparent 48%), $color-ivory-light;
+  box-shadow: $shadow-soft;
+}
+
+.program__route-heading {
+  padding-bottom: $space-4;
+  border-bottom: 1px solid $color-chrome;
+}
+
+.program__route-title {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.program__route-caption {
+  margin: $space-1 0 0;
+  color: $color-muted;
+  font-size: 0.8125rem;
+}
+
+.program__stages {
+  display: grid;
+  gap: $space-2;
+  margin: 0;
+  padding: $space-4 0 0;
+  list-style: none;
+}
+
+.program__stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr);
+  gap: $space-3;
+  align-items: start;
+  padding-bottom: $space-4;
+}
+
+.program__stage:not(:last-child)::after {
+  position: absolute;
+  top: 2.7rem;
+  bottom: 0;
+  left: 1.3rem;
+  border-left: 2px dashed $color-leather;
+  content: '';
+}
+
+.program__stage-number {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 2.75rem;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid $color-burgundy;
+  border-radius: $radius-pill;
+  background: $color-burgundy;
+  color: $color-ivory-light;
+  font-family: $font-display;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.program__stage-label {
+  margin: 0;
+  color: $color-leather;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.program__stage-title {
+  margin: $space-1 0;
+  font-size: 1.25rem;
+}
+
+.program__stage-description {
+  margin: 0;
+  color: $color-muted;
+  font-size: 0.9375rem;
+}
+
+.program__stage-status {
+  grid-column: 2;
+  width: fit-content;
+  padding: 0.125rem $space-2;
+  border-radius: $radius-pill;
+  background: $color-ivory;
+  color: $color-racing-green-dark;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.program__route-note {
+  margin: 0;
+}
+
+@media (min-width: $breakpoint-tablet) {
+  .program__timeline-item {
+    grid-template-columns: 5rem minmax(0, 1fr) auto;
+    gap: $space-4;
+    align-items: center;
+  }
+
+  .program__provisional-label {
+    grid-column: auto;
+  }
+
+  .program__route-panel {
+    padding: $space-6;
+  }
+
+  .program__stages {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: $space-5;
+  }
+
+  .program__stage::after {
+    display: none;
+  }
+}
+
+@media (min-width: $breakpoint-desktop) {
+  .program__schedule,
+  .program__route {
+    gap: $space-6;
+  }
+
+  .program__timeline-item {
+    padding-block: $space-5;
+  }
+
+  .program__stages {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: $space-4;
+    padding-top: $space-6;
+  }
+
+  .program__stage {
+    grid-template-columns: 2.75rem minmax(0, 1fr);
+    gap: $space-3;
+    padding-bottom: 0;
+  }
+
+  .program__stage:not(:last-child)::after {
+    top: 1.3rem;
+    right: -$space-4;
+    bottom: auto;
+    left: calc(2.75rem + #{$space-3});
+    border-top: 2px dashed $color-leather;
+    border-left: 0;
+  }
+
+  .program__stage:not(:last-child)::after {
+    display: block;
+  }
+
+  .program__stage-copy,
+  .program__stage-status {
+    grid-column: 1 / -1;
+  }
+
+  .program__route-note {
+    margin-top: $space-5;
+  }
+}

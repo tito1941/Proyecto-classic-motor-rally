@@ -5,9 +5,9 @@ export interface VehicleCardData {
   number?: string;
   make: string;
   model: string;
-  year?: number;
+  year?: number | null;
   category: string;
-  power?: string;
+  power?: string | null;
   description: string;
   image?: string;
   imageAlt?: string;

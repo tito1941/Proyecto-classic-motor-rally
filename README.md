@@ -1,6 +1,6 @@
 # Classic Motor
 
-Web para el rally y la concentración histórica Classic Motor. La portada presenta el evento y el catálogo permite explorar vehículos ficticios de demostración; programa, inscripción y guía de estilo están preparados para desarrollarse.
+Web para el rally y la concentración histórica Classic Motor. La portada presenta el evento, el catálogo permite explorar vehículos ficticios de demostración y el programa muestra una agenda e itinerario provisionales; inscripción y guía de estilo están preparados para desarrollarse.
 
 ## Empezar
 
@@ -21,9 +21,14 @@ Se abrirá en `http://localhost:4200/`.
 - Inscripción
 - Guía de estilo
 
-El catálogo carga sus fichas desde `public/data/vehicles.json`. Sus marcas, modelos e imágenes son
-contenido ficticio de demostración; los filtros de búsqueda y categoría se actualizan con Angular
-Signals.
+El catálogo carga sus fichas desde `public/data/vehicles.json`; los filtros de búsqueda y categoría
+se actualizan con Angular Signals. Las imágenes originales están en `src/images` y sus versiones
+optimizadas se sirven desde `public/images/vehicles`. Todo el contenido es ilustrativo y no indica
+que los vehículos fotografiados estén inscritos en el rally.
+
+El programa del evento también utiliza horarios y etapas de demostración, separados de la plantilla
+en `src/app/pages/program/program.ts`. No se muestra un trazado geográfico hasta disponer de datos
+confirmados.
 
 Para generar la versión de producción, ejecuta `npm run build`.
 

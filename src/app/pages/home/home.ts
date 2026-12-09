@@ -11,7 +11,9 @@ const featuredVehicles: VehicleCardData[] = [
     category: 'Deportivo abierto',
     description:
       'Una silueta ligera y abierta, pensada para disfrutar del camino con todos los sentidos.',
-    illustration: 'roadster',
+    image: '/images/vehicles/northstar-roadster-1500.jpg',
+    imageAlt:
+      'Roadster clásico verde oscuro descapotable, fotografiado de frente y de lado en un camino',
   },
   {
     id: 'muestra-berlina',
@@ -21,7 +23,9 @@ const featuredVehicles: VehicleCardData[] = [
     category: 'Berlina histórica',
     description:
       'Líneas elegantes y espacio para viajar; un formato que marcó época en las carreteras.',
-    illustration: 'saloon',
+    image: '/images/vehicles/boreal-berlina-2000.jpg',
+    imageAlt:
+      'Berlina clásica roja de cuatro puertas, fotografiada de frente y de lado en una calle',
   },
   {
     id: 'muestra-gran-turismo',
@@ -31,7 +35,8 @@ const featuredVehicles: VehicleCardData[] = [
     category: 'Gran turismo',
     description:
       'La combinación de comodidad y carácter deportivo en una carrocería de largo recorrido.',
-    illustration: 'touring',
+    image: '/images/vehicles/lusitania-coupe-1800.jpg',
+    imageAlt: 'Coupé clásico azul de dos puertas, fotografiado de lado en una carretera',
   },
 ];
 

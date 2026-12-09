@@ -1,2 +1,72 @@
-<h1>Programa / Itinerario</h1>
-<p>Contenido del programa e itinerario pendiente de desarrollo.</p>
+<div class="program">
+  <header class="program__header">
+    <p class="program__eyebrow">Una jornada entre clásicos</p>
+    <h1 class="program__title">Programa e itinerario</h1>
+    <p class="program__intro">
+      Una primera propuesta para organizar el encuentro, las actividades y el recorrido del rally.
+    </p>
+    <p class="program__notice">
+      <strong>Información provisional de demostración.</strong> Horarios, etapas y puntos del
+      recorrido están pendientes de confirmación por la organización.
+    </p>
+  </header>
+
+  <section class="program__schedule" aria-labelledby="program-schedule-title">
+    <div class="program__section-heading">
+      <p class="program__section-eyebrow">A lo largo del día</p>
+      <h2 class="program__section-title" id="program-schedule-title">Agenda orientativa</h2>
+      <p class="program__section-description">
+        Las horas que aparecen a continuación son solo una propuesta de ejemplo.
+      </p>
+    </div>
+
+    <ol class="program__timeline">
+      @for (activity of schedule; track activity.id) {
+        <li class="program__timeline-item">
+          <time class="program__time" [attr.datetime]="activity.time">{{ activity.time }}</time>
+          <div class="program__activity">
+            <h3 class="program__activity-title">{{ activity.title }}</h3>
+            <p class="program__activity-description">{{ activity.description }}</p>
+          </div>
+          <span class="program__provisional-label">Provisional</span>
+        </li>
+      }
+    </ol>
+  </section>
+
+  <section class="program__route" aria-labelledby="program-route-title">
+    <div class="program__section-heading">
+      <p class="program__section-eyebrow">Propuesta de recorrido</p>
+      <h2 class="program__section-title" id="program-route-title">Etapas del rally</h2>
+      <p class="program__section-description">
+        Un esquema de lectura para las paradas previstas; no representa un mapa ni un trazado real.
+      </p>
+    </div>
+
+    <div class="program__route-panel">
+      <div class="program__route-heading">
+        <h3 class="program__route-title">Secuencia ilustrativa</h3>
+        <p class="program__route-caption">Sin localidades ni coordenadas confirmadas</p>
+      </div>
+
+      <ol class="program__stages">
+        @for (stage of stages; track stage.number) {
+          <li class="program__stage">
+            <span class="program__stage-number">{{ stage.number }}</span>
+            <div class="program__stage-copy">
+              <p class="program__stage-label">{{ stage.label }}</p>
+              <h3 class="program__stage-title">{{ stage.title }}</h3>
+              <p class="program__stage-description">{{ stage.description }}</p>
+            </div>
+            <span class="program__stage-status">Por confirmar</span>
+          </li>
+        }
+      </ol>
+
+      <p class="program__route-note">
+        El recorrido definitivo, sus distancias y las ubicaciones de cada parada se publicarán
+        cuando estén confirmados.
+      </p>
+    </div>
+  </section>
+</div>

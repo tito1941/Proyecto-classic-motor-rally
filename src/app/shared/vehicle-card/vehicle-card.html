@@ -52,18 +52,18 @@
     <h3 class="vehicle-card__title" [id]="'vehicle-card-title-' + vehicle().id">
       {{ vehicle().make }} {{ vehicle().model }}
     </h3>
-    @if (vehicle().year || vehicle().power) {
+    @if (vehicle().year != null || vehicle().power != null) {
       <dl class="vehicle-card__specifications">
-        @if (vehicle().year) {
+        @if (vehicle().year != null) {
           <div class="vehicle-card__specification">
             <dt>Año</dt>
-            <dd>{{ vehicle().year }}</dd>
+            <dd>{{ vehicle().year ?? 'Sin confirmar' }}</dd>
           </div>
         }
-        @if (vehicle().power) {
+        @if (vehicle().power != null) {
           <div class="vehicle-card__specification">
             <dt>Potencia</dt>
-            <dd>{{ vehicle().power }}</dd>
+            <dd>{{ vehicle().power ?? 'Sin confirmar' }}</dd>
           </div>
         }
       </dl>
