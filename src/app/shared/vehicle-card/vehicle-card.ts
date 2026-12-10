@@ -1,4 +1,5 @@
 import { Component, input } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 export interface VehicleCardData {
   id: string;
@@ -16,6 +17,7 @@ export interface VehicleCardData {
 }
 
 @Component({
+  imports: [RouterLink],
   selector: 'app-vehicle-card',
   styleUrl: './vehicle-card.scss',
   templateUrl: './vehicle-card.html',

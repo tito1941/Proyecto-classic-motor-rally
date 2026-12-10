@@ -47,7 +47,7 @@
   font-size: clamp(2.2rem, 11vw, 3.4rem);
 }
 
-.home-hero__title span {
+.home-hero__title-emphasis {
   display: block;
   color: $color-chrome;
   font-style: italic;
@@ -105,7 +105,7 @@
   color: $color-ivory-light;
 }
 
-.home-hero :focus-visible {
+.home-hero__action:focus-visible {
   outline-color: $color-ivory-light;
 }
 
@@ -189,7 +189,7 @@
   color: $color-burgundy;
 }
 
-.home-meeting__mark svg {
+.home-meeting__icon {
   width: 2rem;
   fill: none;
   stroke: currentColor;
@@ -217,6 +217,23 @@
   color: $color-burgundy;
   font-size: 0.875rem;
   font-weight: 700;
+}
+
+.home-meeting__map {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.home-meeting__map-image {
+  width: 100%;
+  height: auto;
+  border: 1px solid $color-chrome;
+}
+
+.home-meeting__map-caption {
+  margin-top: $space-2;
+  color: $color-muted;
+  font-size: 0.8125rem;
 }
 
 @media (min-width: $breakpoint-tablet) {

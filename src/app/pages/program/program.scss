@@ -60,6 +60,20 @@
   color: $color-muted;
 }
 
+.program__map {
+  margin: 0;
+}
+
+.program__map-image {
+  width: 100%;
+  height: auto;
+}
+
+.program__map-caption {
+  color: $color-muted;
+  font-size: 0.8125rem;
+}
+
 .program__timeline {
   display: grid;
   margin: 0;

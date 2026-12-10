@@ -28,22 +28,33 @@ La salida de producción se genera en `dist/classic-motor/browser`.
 
 - `/`: presentación, vehículos destacados y punto de encuentro.
 - `/catalogo`: 12 fichas cargadas desde `public/data/vehicles.json`, con búsqueda y filtro reactivos mediante Angular Signals.
-- `/programa`: agenda provisional y esquema de etapas; los horarios y el trazado requieren confirmación.
+- `/catalogo/:id`: ficha técnica individual; se abre al seleccionar una tarjeta.
+- `/programa`: agenda provisional y plano del recorrido facilitado para el evento; los horarios y los detalles de las paradas requieren confirmación.
 - `/inscripcion`: validación frontend; el formulario no envía ni guarda datos en un servidor.
 - `/guia-estilo`: tokens, tipografía y componentes del sistema visual.
 
-La ubicación indicada para la salida es el Recinto Ferial de Velilla de San Antonio. Las denominaciones y los datos del catálogo describen los vehículos presentados en esta web; no constituyen una lista de participantes inscritos.
+El plano facilitado para el evento indica como punto de encuentro C. de la Vega, Villaviciosa, con fecha 27 de diciembre de 2026. Las denominaciones y los datos del catálogo describen los vehículos presentados en esta web; no constituyen una lista de participantes inscritos.
 
 ## Arquitectura y accesibilidad
 
-La aplicación usa Angular Standalone Components y `provideRouter`. Los vehículos se sirven como JSON local, las tarjetas son compartidas y los filtros se derivan con `signal` y `computed`. Los estilos están organizados en SCSS modular, con tokens en `src/styles/_variables.scss`, clases BEM, CSS Grid/Flexbox y diseño Mobile-First.
+La aplicación usa Angular Standalone Components y `provideRouter`. Los vehículos se sirven como JSON local, las tarjetas compartidas enlazan a `/catalogo/:id` y la ficha individual carga el vehículo por su ID. Los filtros se derivan con `signal` y `computed`. Los estilos están organizados en SCSS modular, con tokens en `src/styles/_variables.scss`, clases BEM, CSS Grid/Flexbox y diseño Mobile-First.
 
 La interfaz contempla 375px, 768px y 1440px. Incluye HTML semántico, textos alternativos para imágenes informativas y foco visible con `:focus-visible`.
+
+## Mapa del código
+
+- `src/app/app.routes.ts`: rutas de cada sección y ficha individual.
+- `src/app/pages/`: pantallas de inicio, catálogo, detalle del vehículo, programa, inscripción y guía de estilo.
+- `src/app/shared/vehicle-card/`: tarjeta compartida, enlazada a la ficha del vehículo.
+- `src/app/shared/vehicle-catalog/`: modelo y servicio que consulta el JSON.
+- `public/data/vehicles.json`: datos del catálogo.
+- `src/styles/`: tokens globales, estilos base y layout.
 
 ## Validación
 
 - `npm run build`: compilación de producción verificada.
 - Rutas comprobadas directamente en el servidor local: `/`, `/catalogo`, `/programa`, `/inscripcion` y `/guia-estilo`.
+- Navegación desde una tarjeta a `/catalogo/jaguar-e-type-series-1`, acceso directo a la ficha e ID inexistente comprobados en local.
 - `/guia-estilo` recargada directamente; la ruta responde correctamente en local.
 - Catálogo comprobado con 12 tarjetas e imágenes cargadas.
 - No se encontraron archivos `*.spec.ts`; no hay una suite de pruebas unitarias del proyecto que pueda ejecutarse.
@@ -59,15 +70,15 @@ La interfaz contempla 375px, 768px y 1440px. Incluye HTML semántico, textos alt
 
 ## Herramientas de apoyo
 
-Se utilizó GitHub Copilot como asistente de IA para apoyar la implementación y revisión de componentes Angular, formularios, catálogo JSON y filtros, estilos responsive, accesibilidad, documentación y comprobaciones de compilación y navegación. El alumno debe revisar, comprender y poder explicar el código entregado.
+Se utilizó GitHub Copilot como asistente de IA para apoyar la implementación y revisión de componentes Angular, formularios, catálogo JSON y filtros, navegación a fichas individuales, estilos responsive, accesibilidad, documentación y comprobaciones de compilación y navegación. El alumno debe revisar, comprender y poder explicar el código entregado.
 
 > El alumno debe ser capaz de explicar y modificar en directo cualquier parte de su código; lo que no sepa explicar no se considerará de su autoría
 
 ## Defensa de tres minutos
 
 - **Minuto 1:** mostrar Inicio y el catálogo en 375px, 768px y 1440px; navegar a `/guia-estilo`.
-- **Minuto 2:** explicar Standalone Components y `provideRouter`, el filtrado con `signal`/`computed` y los tokens SCSS.
-- **Minuto 3:** recorrer una tarjeta desde el JSON hasta el componente compartido y enseñar el estado vacío del filtro.
+- **Minuto 2:** explicar Standalone Components y `provideRouter`; seguir un coche desde `vehicles.json`, por el servicio y la tarjeta, hasta `/catalogo/:id`; terminar con el filtrado `signal`/`computed` y los tokens SCSS.
+- **Minuto 3:** abrir una tarjeta, mostrar su URL y ficha técnica, volver al catálogo y enseñar el estado vacío del filtro.
 
 **Práctica de menos de 60 segundos:** cambiar `$color-racing-green` en `src/styles/_variables.scss`, guardar y comprobar el nuevo color en la navegación y en el botón principal de la guía.
 

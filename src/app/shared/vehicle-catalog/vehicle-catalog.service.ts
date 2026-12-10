@@ -1,6 +1,6 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable, inject } from '@angular/core';
-import { Observable } from 'rxjs';
+import { map, Observable } from 'rxjs';
 import { Vehicle } from './vehicle.model';
 
 @Injectable({ providedIn: 'root' })
@@ -9,5 +9,9 @@ export class VehicleCatalogService {
 
   getVehicles(): Observable<Vehicle[]> {
     return this.http.get<Vehicle[]>('/data/vehicles.json');
+  }
+
+  getVehicle(id: string): Observable<Vehicle | undefined> {
+    return this.getVehicles().pipe(map((vehicles) => vehicles.find((vehicle) => vehicle.id === id)));
   }
 }

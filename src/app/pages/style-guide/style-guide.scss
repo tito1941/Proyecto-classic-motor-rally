@@ -97,16 +97,12 @@
 	margin: 0;
 	color: $color-muted;
 	font-size: 0.75rem;
+	overflow-wrap: anywhere;
 }
 
-.style-guide__token-value code {
-	overflow-wrap: anywhere;
+.style-guide__token-property {
 	color: $color-burgundy;
 	font-family: $font-mono;
-}
-
-.style-guide__token-value span {
-	overflow-wrap: anywhere;
 }
 
 .style-guide__type-specimens {

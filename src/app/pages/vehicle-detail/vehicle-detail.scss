@@ -1,0 +1,130 @@
+@use '../../../styles/variables' as *;
+
+.vehicle-detail {
+  display: grid;
+  gap: $space-5;
+}
+
+.vehicle-detail__back {
+  width: fit-content;
+  min-height: 2.75rem;
+  align-content: center;
+  color: $color-burgundy;
+  font-weight: 700;
+}
+
+.vehicle-detail__article {
+  display: grid;
+  gap: $space-5;
+}
+
+.vehicle-detail__figure {
+  margin: 0;
+}
+
+.vehicle-detail__image {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.vehicle-detail__caption,
+.vehicle-detail__eyebrow {
+  color: $color-muted;
+  font-size: 0.8125rem;
+}
+
+.vehicle-detail__caption {
+  margin-top: $space-2;
+}
+
+.vehicle-detail__content,
+.vehicle-detail__header {
+  display: grid;
+  gap: $space-3;
+}
+
+.vehicle-detail__eyebrow,
+.vehicle-detail__description,
+.vehicle-detail__history-copy {
+  margin: 0;
+}
+
+.vehicle-detail__eyebrow {
+  color: $color-leather;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.vehicle-detail__title {
+  margin: 0;
+}
+
+.vehicle-detail__description,
+.vehicle-detail__history-copy {
+  color: $color-muted;
+}
+
+.vehicle-detail__specs,
+.vehicle-detail__history {
+  padding-top: $space-4;
+  border-top: 1px solid $color-chrome;
+}
+
+.vehicle-detail__section-title {
+  margin: 0 0 $space-3;
+  font-size: 1.375rem;
+}
+
+.vehicle-detail__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: $space-4;
+  margin: 0;
+}
+
+.vehicle-detail__specification {
+  display: grid;
+  gap: $space-1;
+}
+
+.vehicle-detail__label {
+  color: $color-muted;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.vehicle-detail__value {
+  margin: 0;
+  color: $color-racing-green-dark;
+  font-weight: 700;
+}
+
+.vehicle-detail__back--bottom {
+  margin-top: $space-2;
+}
+
+.vehicle-detail__status,
+.vehicle-detail__not-found {
+  padding-block: $space-5;
+}
+
+.vehicle-detail__status--error {
+  color: $color-burgundy;
+}
+
+@media (min-width: $breakpoint-tablet) {
+  .vehicle-detail__article {
+    grid-template-columns: minmax(0, 1.1fr) minmax(18rem, 0.9fr);
+    gap: $space-6;
+    align-items: start;
+  }
+}
+
+@media (min-width: $breakpoint-desktop) {
+  .vehicle-detail__article {
+    gap: $space-8;
+  }
+}

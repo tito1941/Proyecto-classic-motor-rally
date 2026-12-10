@@ -13,6 +13,13 @@ export const routes: Routes = [
         (module) => module.VehicleCatalog,
       ),
   },
+    {
+      path: 'catalogo/:id',
+      loadComponent: () =>
+        import('./pages/vehicle-detail/vehicle-detail').then(
+          (module) => module.VehicleDetail,
+        ),
+    },
   {
     path: 'programa',
     loadComponent: () =>

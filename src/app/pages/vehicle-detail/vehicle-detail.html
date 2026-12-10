@@ -1,0 +1,68 @@
+<section class="vehicle-detail" aria-labelledby="vehicle-detail-title">
+  @if (isLoading()) {
+    <p class="vehicle-detail__status" role="status">Cargando ficha del vehículo…</p>
+  } @else if (loadError()) {
+    <p class="vehicle-detail__status vehicle-detail__status--error" role="alert">
+      No se ha podido cargar la ficha. Vuelve al catálogo e inténtalo de nuevo.
+    </p>
+  } @else if (vehicle(); as item) {
+    <a class="vehicle-detail__back" routerLink="/catalogo">← Volver al catálogo</a>
+
+    <article class="vehicle-detail__article">
+      <figure class="vehicle-detail__figure">
+        <img
+          class="vehicle-detail__image"
+          [src]="item.image"
+          [alt]="item.imageAlt"
+          width="900"
+          height="600"
+        />
+        <figcaption class="vehicle-detail__caption">{{ item.category }} · {{ item.year ?? 'Año sin confirmar' }}</figcaption>
+      </figure>
+
+      <div class="vehicle-detail__content">
+        <header class="vehicle-detail__header">
+          <p class="vehicle-detail__eyebrow">Ficha técnica</p>
+          <h1 class="vehicle-detail__title" id="vehicle-detail-title">
+            {{ item.make }} {{ item.model }}
+          </h1>
+          <p class="vehicle-detail__description">{{ item.description }}</p>
+        </header>
+
+        <section class="vehicle-detail__specs" aria-labelledby="vehicle-detail-specs-title">
+          <h2 class="vehicle-detail__section-title" id="vehicle-detail-specs-title">Datos del vehículo</h2>
+          <dl class="vehicle-detail__list">
+            <div class="vehicle-detail__specification">
+              <dt class="vehicle-detail__label">Año</dt>
+              <dd class="vehicle-detail__value">{{ item.year ?? 'Sin confirmar' }}</dd>
+            </div>
+            <div class="vehicle-detail__specification">
+              <dt class="vehicle-detail__label">Categoría</dt>
+              <dd class="vehicle-detail__value">{{ item.category }}</dd>
+            </div>
+            <div class="vehicle-detail__specification">
+              <dt class="vehicle-detail__label">Potencia</dt>
+              <dd class="vehicle-detail__value">{{ item.power ?? 'Sin confirmar' }}</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="vehicle-detail__history" aria-labelledby="vehicle-detail-history-title">
+          <h2 class="vehicle-detail__section-title" id="vehicle-detail-history-title">Historia</h2>
+          <p class="vehicle-detail__history-copy">{{ item.history }}</p>
+        </section>
+
+        <a class="vehicle-detail__back vehicle-detail__back--bottom" routerLink="/catalogo">
+          ← Volver a todos los vehículos
+        </a>
+      </div>
+    </article>
+  } @else {
+    <div class="vehicle-detail__not-found">
+      <p class="vehicle-detail__eyebrow">Ficha no disponible</p>
+      <h1 class="vehicle-detail__title" id="vehicle-detail-title">No encontramos ese vehículo</h1>
+      <p>Puede que el enlace no sea válido o que la ficha ya no esté en el catálogo.</p>
+      <a class="vehicle-detail__back" routerLink="/catalogo">Volver al catálogo</a>
+    </div>
+  }
+</section>
