@@ -1,5 +1,36 @@
 @use 'variables' as *;
 
+:root {
+  --color-racing-green: #{$color-racing-green};
+  --color-racing-green-dark: #{$color-racing-green-dark};
+  --color-leather: #{$color-leather};
+  --color-ivory: #{$color-ivory};
+  --color-ivory-light: #{$color-ivory-light};
+  --color-burgundy: #{$color-burgundy};
+  --color-chrome: #{$color-chrome};
+  --color-ink: #{$color-ink};
+  --color-muted: #{$color-muted};
+  --font-display: #{$font-display};
+  --font-body: #{$font-body};
+  --font-mono: #{$font-mono};
+  --space-1: #{$space-1};
+  --space-2: #{$space-2};
+  --space-3: #{$space-3};
+  --space-4: #{$space-4};
+  --space-5: #{$space-5};
+  --space-6: #{$space-6};
+  --space-7: #{$space-7};
+  --space-8: #{$space-8};
+  --radius-small: #{$radius-small};
+  --radius-medium: #{$radius-medium};
+  --radius-pill: #{$radius-pill};
+  --shadow-soft: #{$shadow-soft};
+  --shadow-header: #{$shadow-header};
+  --breakpoint-mobile: #{$breakpoint-mobile};
+  --breakpoint-tablet: #{$breakpoint-tablet};
+  --breakpoint-desktop: #{$breakpoint-desktop};
+}
+
 *,
 *::before,
 *::after {

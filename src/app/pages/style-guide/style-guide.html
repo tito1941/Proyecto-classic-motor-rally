@@ -1,2 +1,103 @@
-<h1>Guía de estilo</h1>
-<p>Esta página recoge en próximas fases la documentación visual y de estilos.</p>
+<div class="style-guide">
+	<header class="style-guide__header">
+		<p class="style-guide__eyebrow">Classic Motor · Sistema visual</p>
+		<h1 class="style-guide__title">Guía de estilo</h1>
+		<p class="style-guide__intro">
+			Una referencia viva de los tokens y componentes que utiliza el sitio.
+		</p>
+	</header>
+
+	<section class="style-guide__section" aria-labelledby="style-guide-colors-title">
+		<div class="style-guide__section-heading">
+			<p class="style-guide__eyebrow">01 · Identidad</p>
+			<h2 class="style-guide__section-title" id="style-guide-colors-title">Paleta y tokens</h2>
+		</div>
+
+		@for (group of tokenGroups; track group.title) {
+			<div class="style-guide__token-group">
+				<h3 class="style-guide__group-title">{{ group.title }}</h3>
+				<dl class="style-guide__token-list">
+					@for (token of group.tokens; track token.property) {
+						<div class="style-guide__token">
+							@if (group.title === 'Color') {
+								<span
+									class="style-guide__swatch"
+									[style.background-color]="token.value"
+									role="img"
+									[attr.aria-label]="'Muestra de color: ' + token.label"
+								></span>
+							}
+							<dt class="style-guide__token-name">{{ token.label }}</dt>
+							<dd class="style-guide__token-value">
+								<code>{{ token.property }}</code>
+								<span>{{ token.value }}</span>
+							</dd>
+						</div>
+					}
+				</dl>
+			</div>
+		}
+	</section>
+
+	<section class="style-guide__section" aria-labelledby="style-guide-type-title">
+		<div class="style-guide__section-heading">
+			<p class="style-guide__eyebrow">02 · Lectura</p>
+			<h2 class="style-guide__section-title" id="style-guide-type-title">Jerarquía tipográfica</h2>
+		</div>
+
+		<div class="style-guide__type-specimens">
+			<article class="style-guide__type-sample">
+				<p class="style-guide__type-label">Titular · {{ fonts[0].label }}</p>
+				<p class="style-guide__type-display" [style.font-family]="fonts[0].value">Memoria en movimiento</p>
+			</article>
+			<article class="style-guide__type-sample">
+				<p class="style-guide__type-label">Texto · {{ fonts[1].label }}</p>
+				<p class="style-guide__type-body" [style.font-family]="fonts[1].value">
+					El detalle mecánico y la historia de cada vehículo forman parte del recorrido.
+				</p>
+			</article>
+			<article class="style-guide__type-sample">
+				<p class="style-guide__type-label">Datos · {{ fonts[2].label }}</p>
+				<p class="style-guide__type-mono" [style.font-family]="fonts[2].value">CLASSIC MOTOR · 1967</p>
+			</article>
+		</div>
+	</section>
+
+	<section class="style-guide__section" aria-labelledby="style-guide-components-title">
+		<div class="style-guide__section-heading">
+			<p class="style-guide__eyebrow">03 · Interacción</p>
+			<h2 class="style-guide__section-title" id="style-guide-components-title">Componentes base</h2>
+		</div>
+
+		<div class="style-guide__component-grid">
+			<article class="style-guide__component">
+				<h3 class="style-guide__group-title">Botones</h3>
+				<div class="style-guide__button-row">
+					<button class="style-guide__button style-guide__button--primary" type="button">Principal</button>
+					<button class="style-guide__button style-guide__button--secondary" type="button">Secundario</button>
+					<button class="style-guide__button style-guide__button--primary" type="button" disabled>Desactivado</button>
+				</div>
+			</article>
+
+			<article class="style-guide__component">
+				<h3 class="style-guide__group-title">Campo</h3>
+				<label class="style-guide__label" for="sample-field">Nombre del vehículo</label>
+				<input class="style-guide__input" id="sample-field" type="text" value="Coupé clásico" />
+			</article>
+
+			<article class="style-guide__component">
+				<h3 class="style-guide__group-title">Etiqueta</h3>
+				<span class="style-guide__tag">Demostración</span>
+			</article>
+
+			<article class="style-guide__component">
+				<h3 class="style-guide__group-title">Tarjeta</h3>
+				<div class="style-guide__card">
+					<p class="style-guide__card-kicker">Ficha de muestra</p>
+					<p class="style-guide__card-title">Gran turismo europeo</p>
+					<p class="style-guide__card-copy">Diseño, carácter y vocación de largo recorrido.</p>
+				</div>
+			</article>
+		</div>
+	</section>
+</div>

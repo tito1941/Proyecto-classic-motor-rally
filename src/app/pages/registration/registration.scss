@@ -1,0 +1,196 @@
+@use '../../../styles/variables' as *;
+
+.registration {
+	display: grid;
+	gap: $space-6;
+	max-width: 56rem;
+	margin-inline: auto;
+}
+
+.registration__header {
+	display: grid;
+	justify-items: start;
+	gap: $space-2;
+}
+
+.registration__eyebrow {
+	margin: 0;
+	color: $color-leather;
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
+.registration__title {
+	margin: 0;
+}
+
+.registration__intro {
+	margin: 0;
+	color: $color-muted;
+}
+
+.registration__notice {
+	margin: $space-2 0 0;
+	padding: $space-3 $space-4;
+	border-left: 4px solid $color-burgundy;
+	background: $color-ivory-light;
+	color: $color-ink;
+	font-size: 0.9375rem;
+}
+
+.registration__form {
+	display: grid;
+	gap: $space-5;
+	padding: $space-4;
+	border: 1px solid $color-chrome;
+	border-top: 4px solid $color-racing-green;
+	border-radius: $radius-small;
+	background: $color-ivory-light;
+	box-shadow: $shadow-soft;
+}
+
+.registration__form-title {
+	margin: 0;
+	font-size: 1.5rem;
+}
+
+.registration__fieldset {
+	display: grid;
+	gap: $space-4;
+	min-width: 0;
+	margin: 0;
+	padding: 0 0 $space-5;
+	border: 0;
+	border-bottom: 1px solid $color-chrome;
+}
+
+.registration__legend {
+	margin-bottom: $space-4;
+	color: $color-racing-green-dark;
+	font-family: $font-display;
+	font-size: 1.25rem;
+	font-weight: 700;
+}
+
+.registration__fields {
+	display: grid;
+	gap: $space-4;
+}
+
+.registration__field {
+	display: grid;
+	align-content: start;
+	gap: $space-2;
+	min-width: 0;
+}
+
+.registration__label {
+	color: $color-ink;
+	font-size: 0.9375rem;
+	font-weight: 700;
+}
+
+.registration__label span {
+	color: $color-burgundy;
+}
+
+.registration__control {
+	width: 100%;
+	min-height: 2.875rem;
+	padding: $space-2 $space-3;
+	border: 1px solid $color-muted;
+	border-radius: $radius-small;
+	background: #fff;
+	color: $color-ink;
+}
+
+.registration__control[aria-invalid='true'] {
+	border-color: $color-burgundy;
+}
+
+.registration__control:focus-visible {
+	border-color: $color-racing-green;
+	outline-color: $color-racing-green;
+}
+
+.registration__error {
+	margin: 0;
+	color: $color-burgundy;
+	font-size: 0.875rem;
+	font-weight: 600;
+}
+
+.registration__actions {
+	display: grid;
+	justify-items: start;
+	gap: $space-3;
+}
+
+.registration__submit {
+	min-height: 2.875rem;
+	padding: $space-2 $space-5;
+	border: 1px solid $color-racing-green-dark;
+	border-radius: $radius-small;
+	background: $color-racing-green;
+	color: $color-ivory-light;
+	font-weight: 700;
+	cursor: pointer;
+	transition: background-color 160ms ease;
+}
+
+.registration__submit:hover {
+	background: $color-racing-green-dark;
+}
+
+.registration__submit:focus-visible {
+	outline-color: $color-racing-green;
+}
+
+.registration__required-note {
+	margin: 0;
+	color: $color-muted;
+	font-size: 0.875rem;
+}
+
+.registration__confirmation {
+	margin: 0;
+	padding: $space-3 $space-4;
+	border-left: 4px solid $color-racing-green;
+	background: $color-ivory;
+	color: $color-racing-green-dark;
+	font-weight: 700;
+}
+
+@media (min-width: $breakpoint-mobile) {
+	.registration__form {
+		padding: $space-5;
+	}
+}
+
+@media (min-width: $breakpoint-tablet) {
+	.registration {
+		gap: $space-7;
+	}
+
+	.registration__fields {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: $space-5;
+	}
+
+	.registration__form {
+		padding: $space-6;
+	}
+
+	.registration__actions {
+		grid-template-columns: auto 1fr;
+		align-items: center;
+	}
+}
+
+@media (min-width: $breakpoint-desktop) {
+	.registration__form {
+		gap: $space-6;
+	}
+}

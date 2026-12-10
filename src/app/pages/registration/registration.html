@@ -1,2 +1,187 @@
-<h1>Inscripción</h1>
-<p>Contenido del formulario de inscripción pendiente de desarrollo.</p>
+<div class="registration">
+	<header class="registration__header">
+		<p class="registration__eyebrow">I Rally &amp; Concentración Histórica</p>
+		<h1 class="registration__title">Inscripción</h1>
+		<p class="registration__intro">
+			Cuéntanos quién participa y qué clásico le acompaña.
+		</p>
+		<p class="registration__notice">
+			<strong>Demostración frontend.</strong> Los datos se validan en esta página y no se envían ni
+			se guardan en un servidor.
+		</p>
+	</header>
+
+	<form
+		class="registration__form"
+		[formGroup]="registrationForm"
+		(ngSubmit)="submitRegistration()"
+		(input)="clearConfirmation()"
+		(change)="clearConfirmation()"
+		novalidate
+		aria-labelledby="registration-form-title"
+	>
+		<h2 class="registration__form-title" id="registration-form-title">Datos de participación</h2>
+
+		<fieldset class="registration__fieldset">
+			<legend class="registration__legend">Participante</legend>
+
+			<div class="registration__fields">
+				<div class="registration__field">
+					<label class="registration__label" for="first-name">Nombre <span aria-hidden="true">*</span></label>
+					<input
+						class="registration__control"
+						id="first-name"
+						type="text"
+						formControlName="firstName"
+						autocomplete="given-name"
+						required
+						[attr.aria-invalid]="showError('firstName') ? 'true' : null"
+						[attr.aria-describedby]="showError('firstName') ? 'first-name-error' : null"
+					/>
+					@if (showError('firstName')) {
+						<p class="registration__error" id="first-name-error">Escribe un nombre de al menos 2 caracteres.</p>
+					}
+				</div>
+
+				<div class="registration__field">
+					<label class="registration__label" for="last-name">Apellidos <span aria-hidden="true">*</span></label>
+					<input
+						class="registration__control"
+						id="last-name"
+						type="text"
+						formControlName="lastName"
+						autocomplete="family-name"
+						required
+						[attr.aria-invalid]="showError('lastName') ? 'true' : null"
+						[attr.aria-describedby]="showError('lastName') ? 'last-name-error' : null"
+					/>
+					@if (showError('lastName')) {
+						<p class="registration__error" id="last-name-error">Escribe unos apellidos de al menos 2 caracteres.</p>
+					}
+				</div>
+
+				<div class="registration__field">
+					<label class="registration__label" for="email">Correo electrónico <span aria-hidden="true">*</span></label>
+					<input
+						class="registration__control"
+						id="email"
+						type="email"
+						formControlName="email"
+						autocomplete="email"
+						required
+						[attr.aria-invalid]="showError('email') ? 'true' : null"
+						[attr.aria-describedby]="showError('email') ? 'email-error' : null"
+					/>
+					@if (showError('email')) {
+						<p class="registration__error" id="email-error">Introduce un correo electrónico válido.</p>
+					}
+				</div>
+
+				<div class="registration__field">
+					<label class="registration__label" for="phone">Teléfono <span aria-hidden="true">*</span></label>
+					<input
+						class="registration__control"
+						id="phone"
+						type="tel"
+						formControlName="phone"
+						autocomplete="tel"
+						inputmode="tel"
+						required
+						[attr.aria-invalid]="showError('phone') ? 'true' : null"
+						[attr.aria-describedby]="showError('phone') ? 'phone-error' : null"
+					/>
+					@if (showError('phone')) {
+						<p class="registration__error" id="phone-error">Introduce un teléfono válido con al menos 7 dígitos.</p>
+					}
+				</div>
+			</div>
+		</fieldset>
+
+		<fieldset class="registration__fieldset">
+			<legend class="registration__legend">Vehículo clásico</legend>
+
+			<div class="registration__fields">
+				<div class="registration__field">
+					<label class="registration__label" for="make">Marca <span aria-hidden="true">*</span></label>
+					<input
+						class="registration__control"
+						id="make"
+						type="text"
+						formControlName="make"
+						required
+						[attr.aria-invalid]="showError('make') ? 'true' : null"
+						[attr.aria-describedby]="showError('make') ? 'make-error' : null"
+					/>
+					@if (showError('make')) {
+						<p class="registration__error" id="make-error">Indica la marca del vehículo.</p>
+					}
+				</div>
+
+				<div class="registration__field">
+					<label class="registration__label" for="model">Modelo <span aria-hidden="true">*</span></label>
+					<input
+						class="registration__control"
+						id="model"
+						type="text"
+						formControlName="model"
+						required
+						[attr.aria-invalid]="showError('model') ? 'true' : null"
+						[attr.aria-describedby]="showError('model') ? 'model-error' : null"
+					/>
+					@if (showError('model')) {
+						<p class="registration__error" id="model-error">Indica el modelo del vehículo.</p>
+					}
+				</div>
+
+				<div class="registration__field">
+					<label class="registration__label" for="year">Año <span aria-hidden="true">*</span></label>
+					<input
+						class="registration__control"
+						id="year"
+						type="number"
+						formControlName="year"
+						min="1885"
+						[max]="currentYear"
+						required
+						[attr.aria-invalid]="showError('year') ? 'true' : null"
+						[attr.aria-describedby]="showError('year') ? 'year-error' : null"
+					/>
+					@if (showError('year')) {
+						<p class="registration__error" id="year-error">El año debe estar entre 1885 y {{ currentYear }}.</p>
+					}
+				</div>
+
+				<div class="registration__field">
+					<label class="registration__label" for="category">Categoría <span aria-hidden="true">*</span></label>
+					<select
+						class="registration__control"
+						id="category"
+						formControlName="category"
+						required
+						[attr.aria-invalid]="showError('category') ? 'true' : null"
+						[attr.aria-describedby]="showError('category') ? 'category-error' : null"
+					>
+						<option value="" disabled>Selecciona una categoría</option>
+						@for (category of categories; track category) {
+							<option [value]="category">{{ category }}</option>
+						}
+					</select>
+					@if (showError('category')) {
+						<p class="registration__error" id="category-error">Selecciona una categoría.</p>
+					}
+				</div>
+			</div>
+		</fieldset>
+
+		<div class="registration__actions">
+			<button class="registration__submit" type="submit">Validar inscripción</button>
+			<p class="registration__required-note">Los campos marcados con * son obligatorios.</p>
+		</div>
+
+		@if (confirmed) {
+			<p class="registration__confirmation" role="status" aria-live="polite">
+				Validación completada. Esta demostración no ha enviado ni guardado tus datos.
+			</p>
+		}
+	</form>
+</div>
