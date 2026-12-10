@@ -27,15 +27,6 @@
   color: $color-muted;
 }
 
-.catalog__notice {
-  margin: $space-4 0 0;
-  padding: $space-3 $space-4;
-  border-left: 4px solid $color-burgundy;
-  background: $color-ivory-light;
-  color: $color-ink;
-  font-size: 0.9375rem;
-}
-
 .catalog__filters {
   display: grid;
   gap: $space-4;

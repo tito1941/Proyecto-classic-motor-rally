@@ -19,7 +19,7 @@ const schedule: ScheduleActivity[] = [
     id: 'arrival',
     time: '09:00',
     title: 'Recepción de participantes',
-    description: 'Llegada y bienvenida en el punto de encuentro, todavía por confirmar.',
+    description: 'Llegada y bienvenida en el Recinto Ferial de Velilla de San Antonio.',
   },
   {
     id: 'checks',
@@ -59,7 +59,7 @@ const stages: RouteStage[] = [
     number: '01',
     label: 'Inicio',
     title: 'Punto de encuentro',
-    description: 'Recepción y salida desde una ubicación aún pendiente de confirmar.',
+    description: 'Recepción y salida desde el Recinto Ferial de Velilla de San Antonio.',
   },
   {
     number: '02',

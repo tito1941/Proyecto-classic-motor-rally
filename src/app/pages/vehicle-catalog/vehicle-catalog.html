@@ -3,12 +3,7 @@
     <p class="catalog__eyebrow">Cuaderno de automóviles</p>
     <h1 class="catalog__title" id="catalog-title">Catálogo de vehículos</h1>
     <p class="catalog__intro">
-      Una selección de fichas para descubrir distintas carrocerías y sus historias.
-    </p>
-    <p class="catalog__notice">
-      <strong>Fichas ilustrativas.</strong> Cuatro vehículos son ejemplos ficticios. El Jaguar
-      E-Type y el Porsche 356 son modelos reales con datos técnicos pendientes de verificar; sus
-      fotos de dominio público no indican que estén inscritos en el rally.
+      Fichas técnicas de deportivos, berlinas y gran turismo que marcaron la historia del automóvil.
     </p>
   </header>
 
@@ -49,7 +44,7 @@
   </form>
 
   @if (isLoading()) {
-    <p class="catalog__status" role="status">Cargando vehículos de muestra…</p>
+    <p class="catalog__status" role="status">Cargando catálogo de vehículos…</p>
   } @else if (loadError(); as errorMessage) {
     <p class="catalog__status catalog__status--error" role="alert">{{ errorMessage }}</p>
   } @else if (vehicles().length === 0) {

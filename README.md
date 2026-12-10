@@ -1,43 +1,76 @@
 # Classic Motor
 
-Web para el rally y la concentración histórica Classic Motor. La portada presenta el evento, el catálogo permite explorar vehículos ficticios de demostración y el programa muestra una agenda e itinerario provisionales; inscripción y guía de estilo están preparados para desarrollarse.
+Web Angular para el I Rally & Concentración Histórica Classic Motor.
 
-## Empezar
+## Enlaces
 
-Instala las dependencias y arranca la aplicación:
+- Repositorio: [Proyecto Classic Motor en GitHub](https://github.com/tito1941/Proyecto-classic-motor-rally)
+- Web publicada: pendiente de despliegue y verificación. No hay todavía una URL pública confirmada.
+
+## Desarrollo
+
+Requisitos: Node.js y npm.
 
 ```bash
 npm install
 npm start
 ```
 
-Se abrirá en `http://localhost:4200/`.
+La aplicación queda disponible en `http://localhost:4200/`.
 
-## Páginas
+```bash
+npm run build
+```
 
-- Inicio
-- Catálogo de vehículos
-- Programa e itinerario
-- Inscripción
-- Guía de estilo
+La salida de producción se genera en `dist/classic-motor/browser`.
 
-El catálogo carga sus fichas desde `public/data/vehicles.json`; los filtros de búsqueda y categoría
-se actualizan con Angular Signals. Las imágenes originales están en `src/images` y sus versiones
-optimizadas se sirven desde `public/images/vehicles`. Todo el contenido es ilustrativo y no indica
-que los vehículos fotografiados estén inscritos en el rally.
+## Secciones
 
-El programa del evento también utiliza horarios y etapas de demostración, separados de la plantilla
-en `src/app/pages/program/program.ts`. No se muestra un trazado geográfico hasta disponer de datos
-confirmados.
+- `/`: presentación, vehículos destacados y punto de encuentro.
+- `/catalogo`: 12 fichas cargadas desde `public/data/vehicles.json`, con búsqueda y filtro reactivos mediante Angular Signals.
+- `/programa`: agenda provisional y esquema de etapas; los horarios y el trazado requieren confirmación.
+- `/inscripcion`: validación frontend; el formulario no envía ni guarda datos en un servidor.
+- `/guia-estilo`: tokens, tipografía y componentes del sistema visual.
 
-Para generar la versión de producción, ejecuta `npm run build`.
+La ubicación indicada para la salida es el Recinto Ferial de Velilla de San Antonio. Las denominaciones y los datos del catálogo describen los vehículos presentados en esta web; no constituyen una lista de participantes inscritos.
 
-## Sistema visual
+## Arquitectura y accesibilidad
 
-Los tokens de color, tipografía, espaciado, radios, sombras y breakpoints están centralizados en
-`src/styles/_variables.scss`. Los estilos globales y de layout se encuentran en `src/styles/`;
-la cabecera, navegación y pie compartidos se definen en `src/app/app.html` y `src/app/app.scss`.
+La aplicación usa Angular Standalone Components y `provideRouter`. Los vehículos se sirven como JSON local, las tarjetas son compartidas y los filtros se derivan con `signal` y `computed`. Los estilos están organizados en SCSS modular, con tokens en `src/styles/_variables.scss`, clases BEM, CSS Grid/Flexbox y diseño Mobile-First.
 
-El diseño es Mobile-First y contempla 375px, 768px y 1440px. Comprueba esos anchos desde las
-herramientas de desarrollador del navegador, y verifica también que la navegación se pueda recorrer
-con el teclado y que el indicador de foco sea visible.
+La interfaz contempla 375px, 768px y 1440px. Incluye HTML semántico, textos alternativos para imágenes informativas y foco visible con `:focus-visible`.
+
+## Validación
+
+- `npm run build`: compilación de producción verificada.
+- Rutas comprobadas directamente en el servidor local: `/`, `/catalogo`, `/programa`, `/inscripcion` y `/guia-estilo`.
+- `/guia-estilo` recargada directamente; la ruta responde correctamente en local.
+- Catálogo comprobado con 12 tarjetas e imágenes cargadas.
+- No se encontraron archivos `*.spec.ts`; no hay una suite de pruebas unitarias del proyecto que pueda ejecutarse.
+- La publicación y las rutas directas en el dominio público siguen pendientes de verificar.
+
+## Despliegue en Netlify
+
+1. Sube el repositorio a GitHub y crea un sitio nuevo en Netlify conectado a ese repositorio.
+2. Selecciona la rama `main`.
+3. Configura el comando de build como `npm run build` y el directorio de publicación como `dist/classic-motor/browser`.
+4. El archivo `public/_redirects` proporciona el fallback de Angular para las rutas internas.
+5. Tras el despliegue, abre cada ruta directamente y recarga `/guia-estilo`. Añade aquí la URL pública solo después de comprobarla.
+
+## Herramientas de apoyo
+
+Se utilizó GitHub Copilot como asistente de IA para apoyar la implementación y revisión de componentes Angular, formularios, catálogo JSON y filtros, estilos responsive, accesibilidad, documentación y comprobaciones de compilación y navegación. El alumno debe revisar, comprender y poder explicar el código entregado.
+
+> El alumno debe ser capaz de explicar y modificar en directo cualquier parte de su código; lo que no sepa explicar no se considerará de su autoría
+
+## Defensa de tres minutos
+
+- **Minuto 1:** mostrar Inicio y el catálogo en 375px, 768px y 1440px; navegar a `/guia-estilo`.
+- **Minuto 2:** explicar Standalone Components y `provideRouter`, el filtrado con `signal`/`computed` y los tokens SCSS.
+- **Minuto 3:** recorrer una tarjeta desde el JSON hasta el componente compartido y enseñar el estado vacío del filtro.
+
+**Práctica de menos de 60 segundos:** cambiar `$color-racing-green` en `src/styles/_variables.scss`, guardar y comprobar el nuevo color en la navegación y en el botón principal de la guía.
+
+## Preparación del ZIP
+
+El paquete de entrega debe llamarse `DIW-T1-NN.zip`, incluir `.git` y excluir `node_modules`. Sustituye `NN` por el número asignado antes de entregarlo. Comprueba el contenido del archivo antes de subirlo.

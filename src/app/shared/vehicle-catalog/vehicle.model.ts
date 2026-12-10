@@ -9,4 +9,5 @@ export interface Vehicle {
   imageAlt: string;
   description: string;
   history: string;
+  illustration?: 'roadster' | 'saloon' | 'touring';
 }
