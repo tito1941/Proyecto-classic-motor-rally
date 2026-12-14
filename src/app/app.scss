@@ -1,4 +1,5 @@
-@use '../styles/variables' as *;
+// Menú, contenido de la ruta actual y pie de página.
+@use '../estilos/variables' as *;
 
 :host {
   display: block;

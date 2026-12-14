@@ -1,3 +1,4 @@
+// Menú, contenido de la ruta actual y pie de página.
 import { Component } from '@angular/core';
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 

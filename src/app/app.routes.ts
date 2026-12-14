@@ -1,48 +1,49 @@
+// Asocia cada dirección con su pantalla. La ficha recibe el ID por la URL.
 import { Routes } from '@angular/router';
 
 export const routes: Routes = [
   {
     path: '',
     loadComponent: () =>
-      import('./pages/home/home').then((module) => module.Home),
+      import('./paginas/inicio/home').then((module) => module.Home),
   },
   {
     path: 'catalogo',
     loadComponent: () =>
-      import('./pages/vehicle-catalog/vehicle-catalog').then(
+      import('./paginas/catalogo/vehicle-catalog').then(
         (module) => module.VehicleCatalog,
       ),
   },
     {
       path: 'catalogo/:id',
       loadComponent: () =>
-        import('./pages/vehicle-detail/vehicle-detail').then(
+        import('./paginas/ficha-vehiculo/vehicle-detail').then(
           (module) => module.VehicleDetail,
         ),
     },
   {
     path: 'programa',
     loadComponent: () =>
-      import('./pages/program/program').then((module) => module.Program),
+      import('./paginas/programa/program').then((module) => module.Program),
   },
   {
     path: 'inscripcion',
     loadComponent: () =>
-      import('./pages/registration/registration').then(
+      import('./paginas/inscripcion/registration').then(
         (module) => module.Registration,
       ),
   },
   {
     path: 'guia-estilo',
     loadComponent: () =>
-      import('./pages/style-guide/style-guide').then(
+      import('./paginas/guia-de-estilo/style-guide').then(
         (module) => module.StyleGuide,
       ),
   },
   {
     path: '**',
     loadComponent: () =>
-      import('./pages/not-found/not-found').then(
+      import('./paginas/pagina-no-encontrada/not-found').then(
         (module) => module.NotFound,
       ),
   },

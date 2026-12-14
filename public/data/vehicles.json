@@ -9,7 +9,9 @@
     "image": "/images/vehicles/Jaguar%20E-Type%20Spider.png",
     "imageAlt": "Jaguar E-Type Spider descapotable plateado en un camino rural",
     "description": "Un deportivo británico de líneas fluidas, capó largo y motor XK de seis cilindros.",
-    "history": "Presentado en el Salón de Ginebra de 1961, el E-Type se convirtió en uno de los grandes iconos de Jaguar."
+    "history": "Presentado en el Salón de Ginebra de 1961, el E-Type se convirtió en uno de los grandes iconos de Jaguar.",
+    "bodyStyle": "Roadster biplaza",
+    "highlight": "Fíjate en lo bajo que queda el coche y en la distancia entre el morro y el parabrisas. Con la capota bajada se aprecia mejor el contraste entre el capó largo y el habitáculo corto."
   },
   {
     "id": "porsche-356-pre-a",
@@ -21,7 +23,9 @@
     "image": "/images/vehicles/Porsche%20356%20Pre-A%20Coup%C3%A9.png",
     "imageAlt": "Porsche 356 Pre-A Coupé burdeos frente a un muro de ladrillo",
     "description": "Coupé compacto de motor bóxer trasero y una silueta que definió el lenguaje inicial de Porsche.",
-    "history": "El 356 fue el primer modelo de producción de Porsche y se fabricó en distintas carrocerías y motorizaciones."
+    "history": "El 356 fue el primer modelo de producción de Porsche y se fabricó en distintas carrocerías y motorizaciones.",
+    "bodyStyle": "Coupé de dos puertas",
+    "highlight": "El techo redondeado cae de forma continua hacia la parte trasera, donde va el motor. Los faros integrados y el tamaño compacto le dan una silueta muy distinta a la de los descapotables del catálogo."
   },
   {
     "id": "northstar-roadster-1500",
@@ -33,7 +37,9 @@
     "image": "/images/vehicles/Northstar%20Roadster%201500.png",
     "imageAlt": "Northstar Roadster 1500 verde oscuro descapotable en un camino",
     "description": "Un roadster de cabina abierta y tamaño ligero, pensado para carreteras secundarias.",
-    "history": "Su carrocería compacta y abierta refleja el estilo de los deportivos ligeros de finales de los años cincuenta."
+    "history": "Su carrocería compacta y abierta refleja el estilo de los deportivos ligeros de finales de los años cincuenta.",
+    "bodyStyle": "Roadster de cabina abierta",
+    "highlight": "La vista lateral deja ver lo compacta que es la cabina. El verde oscuro y la carrocería abierta ayudan a distinguirlo de los turismos de techo fijo de la selección."
   },
   {
     "id": "boreal-berlina-2000",
@@ -45,7 +51,9 @@
     "image": "/images/vehicles/Boreal%20Berlina%202000.png",
     "imageAlt": "Boreal Berlina 2000 roja de cuatro puertas estacionada junto a un edificio",
     "description": "Una berlina de cuatro puertas con silueta sobria y detalles cromados.",
-    "history": "Su diseño combina una carrocería familiar con el estilo de las berlinas europeas de los años sesenta."
+    "history": "Su diseño combina una carrocería familiar con el estilo de las berlinas europeas de los años sesenta.",
+    "bodyStyle": "Berlina de cuatro puertas",
+    "highlight": "Las cuatro puertas, el techo alto y los marcos cromados muestran un enfoque más práctico que el de los deportivos biplaza. Su acabado rojo hace resaltar el cromo alrededor de las ventanillas."
   },
   {
     "id": "lusitania-coupe-1800",
@@ -57,7 +65,9 @@
     "image": "/images/vehicles/Lusitania%20Coup%C3%A9%201800.png",
     "imageAlt": "Lusitania Coupé 1800 azul de dos puertas junto a un muro",
     "description": "Un coupé de techo bajo que combina una carrocería elegante con un motor de 1.800 cc.",
-    "history": "Su silueta de dos puertas representa el diseño gran turismo europeo de mediados de los años sesenta."
+    "history": "Su silueta de dos puertas representa el diseño gran turismo europeo de mediados de los años sesenta.",
+    "bodyStyle": "Coupé de dos puertas",
+    "highlight": "Observa cómo la línea del techo baja hacia la zaga. La combinación de dos puertas y un perfil bajo resulta más deportiva que la de una berlina de la misma época."
   },
   {
     "id": "valverde-touring-1900",
@@ -69,7 +79,9 @@
     "image": "/images/vehicles/Valverde%20Touring%201900.png",
     "imageAlt": "Valverde Touring 1900 descapotable color marfil con detalles cromados",
     "description": "Un turismo descapotable de líneas redondeadas, acabado claro y detalles cromados.",
-    "history": "Su carrocería abierta y su nombre evocan los deportivos de turismo de finales de los años sesenta."
+    "history": "Su carrocería abierta y su nombre evocan los deportivos de turismo de finales de los años sesenta.",
+    "bodyStyle": "Turismo descapotable",
+    "highlight": "La carrocería abierta deja apreciar mejor la línea superior, sin la interrupción de un techo fijo. El tono marfil y el cromado refuerzan su estilo de turismo clásico."
   },
   {
     "id": "mercedes-benz-190-sl",
@@ -82,7 +94,9 @@
     "imageAlt": "Mercedes-Benz 190 SL negro descapotable con tapicería roja",
     "illustration": "roadster",
     "description": "Un descapotable de turismo con motor de cuatro cilindros y una línea elegante de posguerra.",
-    "history": "El 190 SL compartió la inspiración estilística del 300 SL en una configuración más accesible."
+    "history": "El 190 SL compartió la inspiración estilística del 300 SL en una configuración más accesible.",
+    "bodyStyle": "Roadster de turismo",
+    "highlight": "En esta imagen destacan el contraste entre la tapicería roja y la carrocería negra, y la estrella en la parrilla. Es un buen ejemplo para comparar un descapotable de turismo con otro de aspecto más deportivo, como el Triumph."
   },
   {
     "id": "triumph-tr3a",
@@ -95,7 +109,9 @@
     "imageAlt": "Triumph TR3A verde oscuro descapotable en un camino",
     "illustration": "roadster",
     "description": "Un deportivo británico biplaza de respuesta directa y rasgos clásicos de competición.",
-    "history": "La actualización conocida como TR3A incorporó cambios de carrocería y mejoras de uso diario."
+    "history": "La actualización conocida como TR3A incorporó cambios de carrocería y mejoras de uso diario.",
+    "bodyStyle": "Roadster biplaza",
+    "highlight": "La cabina abierta y las proporciones compactas dan protagonismo a la parte delantera. Comparado con el Mercedes 190 SL, el Triumph tiene una presentación más sencilla y deportiva."
   },
   {
     "id": "citroen-ds-21",
@@ -108,7 +124,9 @@
     "imageAlt": "Citroën DS 21 verde oscuro descapotable en un campo",
     "illustration": "saloon",
     "description": "Una berlina de gran confort, reconocible por su perfil aerodinámico y su suspensión hidroneumática.",
-    "history": "El DS 21 amplió la gama con un motor de mayor cilindrada a mediados de los años sesenta."
+    "history": "El DS 21 amplió la gama con un motor de mayor cilindrada a mediados de los años sesenta.",
+    "bodyStyle": "Berlina (modelo de origen)",
+    "highlight": "Fíjate en cómo el morro y la zaga se estrechan en lugar de acabar en líneas rectas. En el DS, el confort es tan importante como la silueta: la suspensión hidroneumática es una de sus señas de identidad."
   },
   {
     "id": "ford-mustang-fastback-289",
@@ -121,7 +139,9 @@
     "imageAlt": "Ford Mustang Fastback blanco con franjas azules",
     "illustration": "touring",
     "description": "Un fastback estadounidense de proporciones musculosas y motor V8 de 4,7 litros.",
-    "history": "La carrocería Fastback de 1967 recibió un diseño más amplio y una oferta de motores renovada."
+    "history": "La carrocería Fastback de 1967 recibió un diseño más amplio y una oferta de motores renovada.",
+    "bodyStyle": "Coupé fastback",
+    "highlight": "El término fastback describe la línea del techo, que baja de forma continua hacia la parte trasera. En la foto las franjas azules recorren la carrocería blanca y hacen más fácil seguir ese perfil."
   },
   {
     "id": "mini-cooper-s-mk1",
@@ -134,7 +154,9 @@
     "imageAlt": "Mini Cooper S Mk I rojo de tres puertas con faros auxiliares",
     "illustration": "touring",
     "description": "Un compacto de motor delantero transversal y tracción delantera, preparado para ofrecer agilidad.",
-    "history": "El Cooper S de 1071 cc debutó en 1963 y cosechó éxitos en los rallyes internacionales."
+    "history": "El Cooper S de 1071 cc debutó en 1963 y cosechó éxitos en los rallyes internacionales.",
+    "bodyStyle": "Compacto de tres puertas",
+    "highlight": "Los faros auxiliares de la imagen recuerdan su faceta de rally. El motor transversal y la tracción delantera son claves para entender cómo se aprovechó el espacio en un coche tan corto."
   },
   {
     "id": "fiat-124-sport-spider",
@@ -147,6 +169,8 @@
     "imageAlt": "Fiat 124 Sport Spider azul oscuro descapotable",
     "illustration": "roadster",
     "description": "Un descapotable italiano de cuatro plazas, con proporciones equilibradas y motor de doble árbol de levas.",
-    "history": "Diseñado por Pininfarina, el 124 Sport Spider se presentó en el Salón de Turín de 1966."
+    "history": "Diseñado por Pininfarina, el 124 Sport Spider se presentó en el Salón de Turín de 1966.",
+    "bodyStyle": "Descapotable de cuatro plazas",
+    "highlight": "Si lo comparas con los roadsters biplaza, su propuesta es distinta: combina la conducción al aire libre con cuatro plazas. En la imagen destacan la carrocería azul oscura y el perfil abierto."
   }
 ]
